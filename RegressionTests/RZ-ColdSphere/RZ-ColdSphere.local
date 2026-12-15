@@ -1,0 +1,8 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(cd "$(dirname "$0")" && pwd)"
+export OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}"
+export OMP_PROC_BIND="${OMP_PROC_BIND:-false}"
+name="$(basename "$0" .local)"
+"${OPALX_MPIEXEC:-mpirun}" -np "${OPALX_MPI_RANKS:-1}" "${OPALX_EXE_PATH:?Set OPALX_EXE_PATH to the binary directory}/opalx" "$name.in" --info 1 "$@" 2>&1
+"${OPALX_PYTHON:-python3}" validate.py --stat "$name.stat"

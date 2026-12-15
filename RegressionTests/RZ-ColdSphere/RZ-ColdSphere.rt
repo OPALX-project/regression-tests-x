@@ -1,0 +1,10 @@
+"Cold nonlinear sphere with fresh r-z solves and an independent relativistic shell reference"
+stat "t" last 1E-10
+stat "numParticles" last 1E-10
+stat "charge" last 1E-10
+stat "rms_x" last 5E-3
+stat "rms_y" last 5E-3
+stat "rms_s" last 5E-3
+stat "emit_x" last 7.5E-2
+stat "emit_y" last 7.5E-2
+stat "emit_s" last 7.5E-2

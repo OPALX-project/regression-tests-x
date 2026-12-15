@@ -1,0 +1,38 @@
+SDDS1
+&column
+    name=t,
+    type=double
+&end
+&column
+    name=numParticles,
+    type=double
+&end
+&column
+    name=charge,
+    type=double
+&end
+&column
+    name=ref_pz,
+    type=double
+&end
+&column
+    name=energy,
+    type=double
+&end
+&column
+    name=rms_ps,
+    type=double
+&end
+&column
+    name=rms_px,
+    type=double
+&end
+&column
+    name=rms_py,
+    type=double
+&end
+&data
+    mode=ascii,
+    no_row_counts=1
+&end
+1.0000000000000001e-01	4.0000000000000000e+00	-3.9999999999999999e-12	3.0862932654238273e+00	1.1468131782961419e+00	0.0000000000000000e+00	0.0000000000000000e+00	0.0000000000000000e+00

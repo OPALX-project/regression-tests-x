@@ -84,3 +84,9 @@ and 1 pC half-turn tracking controls. Their test-local `validate.py` checks ever
 time step against an independent covariance model. Direct-launch CI runners
 must invoke that hook in addition to their conventional `.rt` baseline checks;
 last/average comparisons alone do not enforce the all-step physics criterion.
+
+## Fast analytic tracking regressions
+
+The [r–z cold sphere and centered RK4 cavity cases](docs/fast-analytic-tracking.md)
+use independent analytic references and run in under two seconds combined
+on the measured Mac Release/OpenMP build.
