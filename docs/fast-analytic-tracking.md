@@ -49,8 +49,8 @@ Regenerate the inputs and independent reference with
 `python3 -B validate.py --generate` in the case folder. Regeneration and
 runtime validation both use the Python standard library.
 
-On the Mac Release/OpenMP build, the maximum deviation of the checked
-field-induced changes was 0.62% with either one or two MPI ranks.
+On the Mac Release build with Kokkos Serial, the maximum deviation of the
+checked field-induced changes was 0.62% with either one or two MPI ranks.
 Turning the mirror off caused the centroid displacement check to fail
 at the first 1 ps sample.
 
