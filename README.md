@@ -87,6 +87,5 @@ last/average comparisons alone do not enforce the all-step physics criterion.
 
 ## Fast analytic tracking regressions
 
-The [r–z cold sphere and centered RK4 cavity cases](docs/fast-analytic-tracking.md)
-use independent analytic references and run in under two seconds combined
-on the measured Mac Release/OpenMP build.
+The [free-space and grounded-plane r–z cold spheres and centered RK4 cavity](docs/fast-analytic-tracking.md)
+use independent analytic references. Each case includes an all-step validator.

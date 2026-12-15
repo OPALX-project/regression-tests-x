@@ -24,6 +24,36 @@ runs the observed maxima were approximately 0.053% in RMS size and 3.8% in
 emittance over those windows. Disabling space charge caused the first RMS
 failure at 0.20 ns.
 
+## RZ-GroundedSphere
+
+This axisymmetric LF2 midpoint drift preloads a −2 nC cold sphere of
+radius 10 mm with its center 11 mm from a planar conductor at zero
+potential. The initial density is proportional to the squared distance
+from the center. A deterministic octant-reflected Halton launch uses
+4,096 particles on a nominal 32 × 64 mesh. A uniform axial velocity of
+0.001c supplies the tracking reference. The case uses fresh fields on
+eight 1 ps steps and enables the grounded plane on its preloaded source.
+
+The validation uses the exact electrostatic launch acceleration sampled
+on the same points. The real charge encloses $Q(r/R)^5$, and the
+opposite-sign reflected sphere contributes the exterior field of a point
+charge at the reflected center. The short-time approximation holds the
+launch acceleration fixed to obtain momentum spreads and the quadratic
+position change. The centroid displacement is measured relative to the
+drifting reference. The tolerance for an RMS size applies to its change
+from launch, so the nearly constant initial size cannot mask field errors.
+The `.rt` checks the final row with absolute tolerances, and the `.local`
+wrapper applies the field-sensitive 3% tolerances at all eight times.
+
+Regenerate the inputs and independent reference with
+`python3 -B validate.py --generate` in the case folder. Regeneration and
+runtime validation both use the Python standard library.
+
+On the Mac Release/OpenMP build, the maximum deviation of the checked
+field-induced changes was 0.62% with either one or two MPI ranks.
+Turning the mirror off caused the centroid displacement check to fail
+at the first 1 ps sample.
+
 ## RK4-CenteredCavityBoundary
 
 Four identical electrons start on axis with (p_z/(mc)=2.5). One 100 ps RK4
