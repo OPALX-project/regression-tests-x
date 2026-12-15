@@ -1,0 +1,6 @@
+"Centered ideal RF junction with analytic four-stage momentum and energy"
+stat "t" last 1E-10
+stat "numParticles" last 1E-10
+stat "charge" last 1E-10
+stat "ref_pz" last 1E-10
+stat "energy" last 1E-10
