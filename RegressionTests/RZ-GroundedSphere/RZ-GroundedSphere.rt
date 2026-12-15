@@ -1,0 +1,12 @@
+"Axisymmetric cold sphere with a 1 mm gap to a grounded plane"
+stat "t" last 1E-12
+stat "numParticles" last 1E-10
+stat "charge" last 1E-20
+# Absolute limits are about 3% of each field-induced change at 8 ps.
+stat "mean_s" last 6.3E-9
+stat "rms_x" last 1.05E-8
+stat "rms_y" last 1.05E-8
+stat "rms_s" last 1.5E-8
+stat "rms_px" last 9E-6
+stat "rms_py" last 9E-6
+stat "rms_ps" last 1.22E-5
